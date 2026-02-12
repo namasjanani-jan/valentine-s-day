@@ -1,0 +1,151 @@
+body
+{
+	
+	background-color:#260815;
+	padding:0px;
+	margin:0px;
+		border:5px solid #ebccdc;
+}
+
+.m1
+{
+	border:5px solid #17030b;
+	height:400px;
+	width:540px;
+	margin:auto;
+	margin-top:130px;
+	border-radius:0px 50px;
+	background-color:#d6d2d4;
+	
+}
+#s1
+{
+	margin-top:10px;
+	margin-left:160px;
+	height:40px;
+	width:175px;
+	border-radius:0px 20px;
+	background-color:#eddde5;
+	border:5px solid #f9f5fa;
+	color:#d80d0c;
+	font-size:13px;
+	padding-left:55px;
+	
+}
+#s2
+{
+	margin-top:40px;
+	margin-left:240px;
+	height:40px;
+	width:100px;
+	color: #d6d2d4;
+		background-color:#4f1d40;
+		border:3px solid #d6d2d4;
+		border-radius:10px 10px;
+}
+
+
+
+#s4
+{
+	margin-top:2px;
+	margin-left:185px;
+	height:40px;
+	width:170px;
+	font-size:37px;
+	color:#d80d0c;
+	
+}
+#s5
+{
+	height:45px;
+	width:45px;
+	
+}
+.dm
+{
+	display:flex;
+	margin-top:80px;
+	
+}
+
+.dm img
+{
+	
+	margin-top:0px;
+	
+}
+#s3
+{
+	margin-left:240px;
+	
+	
+}
+#s7
+{
+	color:#d80d0c;
+	
+	
+}
+#heart-container{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    width:25px;
+    height:25px;
+    transform: rotate(-45deg);
+    animation: floatUp 4s linear forwards;
+}
+
+/* Silver metallic gradient */
+.heart,
+.heart::before,
+.heart::after{
+    background: linear-gradient(135deg,
+        #f5f5f5 0%,
+        #c0c0c0 25%,
+        #ffffff 50%,
+        #a9a9a9 75%,
+        #e0e0e0 100%);
+}
+
+/* Heart shape */
+.heart::before,
+.heart::after{
+    content:"";
+    position:absolute;
+    width:25px;
+    height:25px;
+    border-radius:50%;
+}
+
+.heart::before{
+    top:-12.5px;
+    left:0;
+}
+
+.heart::after{
+    left:12.5px;
+    top:0;
+}
+
+/* Floating animation */
+@keyframes floatUp{
+    0%{
+        transform: translateY(0) rotate(-45deg) scale(0.8);
+        opacity:1;
+    }
+    100%{
+        transform: translateY(-800px) rotate(-45deg) scale(1.2);
+        opacity:0;
+    }
+}
+
